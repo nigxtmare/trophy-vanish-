@@ -1,0 +1,36 @@
+trophy:
+  material: NETHER_STAR
+  name: '&6&lTrophy of Vanishing'
+  lore:
+    - '&7Right-click to become invisible for 10 minutes.'
+    - '&7Cooldown: 5 minutes.'
+  # Custom look. Leave empty for a plain nether star.
+  # Once the texture resource pack is on your server, set this to one of:
+  #   trophyvanish:trophy_figure   (golden sneaking player)
+  #   trophyvanish:trophy_base     (golden sneaking player on a base)
+  # Then run /trophy again to get a new trophy (old ones keep their old look).
+  item-model: ''
+
+effect-duration-seconds: 600
+cooldown-seconds: 300
+
+# All vanilla Minecraft sounds, so no resource pack is needed for these.
+sounds:
+  activate:
+    sound: entity.experience_orb.pickup
+    volume: 1.0
+    pitch: 1.0
+  cooldown:
+    sound: entity.villager.no
+    volume: 1.0
+    pitch: 1.0
+  ready:
+    sound: block.beacon.activate
+    volume: 1.0
+    pitch: 1.0
+
+messages:
+  activated: '&aYou vanished for &f{duration}&a.'
+  cooldown: '&cTrophy is recharging. Try again in &f{time}&c.'
+  ready: '&aYour Trophy of Vanishing is recharged and ready to use!'
+  received: '&6You received a Trophy of Vanishing.'

@@ -1,0 +1,19 @@
+name: TrophyVanish
+version: 1.1.0
+main: dev.codex.trophyvanish.TrophyVanishPlugin
+api-version: '1.21'
+author: Nigxtmare
+commands:
+  trophy:
+    description: Get or give the Trophy of Vanishing.
+    usage: /trophy [give <player> | reset [player]]
+permissions:
+  trophyvanish.use:
+    description: Lets a player get their own trophy with /trophy.
+    default: true
+  trophyvanish.give:
+    description: Lets a player give trophies to other online players.
+    default: op
+  trophyvanish.reset:
+    description: Lets a player clear Trophy of Vanishing cooldowns.
+    default: op
